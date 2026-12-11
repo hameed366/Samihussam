@@ -1,0 +1,20 @@
+{
+  "name": "مهمة سامي الفضائية",
+  "short_name": "مهمة سامي",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#123c35",
+  "theme_color": "#123c35",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
